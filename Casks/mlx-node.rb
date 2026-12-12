@@ -1,6 +1,6 @@
 cask "mlx-node" do
-  version "0.19.3"
-  sha256 "bf2189a39015422ddb4516ccef00cfc47794aa4b4bf719f2278bfe32c7f9b880"
+  version "0.21.1"
+  sha256 "18ba6962dce9b89758c66cfbe41c63b63c9b97e0ffeb1edb5e61c682caed8406"
 
   url "https://mlx.app/api/download/mac/#{version}"
   name "MLX Node"
